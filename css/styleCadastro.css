@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("../img/fundoLogin.png");
+    background-size: cover;
+    /* centarliza o codigo*/
+    background-position: center;
+    /* impede a repeição da imagem */
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.partesRoxas {
+    color: #542BBB;
+}
+
+.partesBrancas {
+    color: rgb(255, 255, 255)
+}
+
+.caixaCadastro {
+    position: absolute;
+    width: 500px;
+    height: 490px;
+    background-color: #110F2D;
+    border: 1px solid #321880;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: center;
+    justify-self: center;
+    top: 100px;
+    gap: 10px;
+}
+
+.icone {
+    position: absolute;
+    width: 40px;
+    height: auto;
+    background-color: #321880;
+    border-radius: 20%;
+}
+
+.nome {
+    position: absolute;
+    top: 40px;
+
+}
+
+.inputCadastro {
+    position: relative;
+    background-color: #110F2D;
+    width: 80%;
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    height: auto;
+    padding: 10px;
+    border: 1px solid #321880;
+    border-radius: 8px;
+    color: #a69dcb;
+    gap: 20px;
+    top: 170px;
+}
+
+.poppins-bold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.inter {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+.descicao {
+    position: absolute;
+    top: 120px;
+    font-size: 20px;
+    color: #a69dcb;
+}
+
+.botaoCadastro {
+    position: absolute;
+    background-color: #6C2BFF;
+    border: 1px solid #6C2BFF;
+    border-radius: 8px;
+    padding: 10px;
+    display: flex;
+    justify-items: center;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    height: auto;
+    bottom: 80px;
+    color: #a69dcb;
+}
+
+.linkEntrar{
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    color:#a69dcb;
+    bottom:30px;
+    right: 179px;
+}
+
+.miniTexto{
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    color:#a69dcb;
+    bottom:30px;
+    left: 120px;
+}
+.recado{
+    position: absolute;
+    color: #a69dcb;
+    bottom: 55px;
+    font-size: 16px;
+} 

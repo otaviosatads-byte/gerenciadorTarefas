@@ -1,0 +1,50 @@
+* {
+    /* marger espaçameot dos itens */
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.lateral{
+    position: absolute;
+    height: 100%;
+    width: 160px;
+    display: flex;
+    background-color: #100A2B;
+    border: 1px solid #34206B;
+    justify-content: center;
+    flex-direction: column;
+
+}
+.nomeLateral{
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    font-size: 10px;
+    top: 10px;
+    left: 10px;
+}
+
+.partesRoxas {
+    color: #542BBB;
+}
+
+.partesBrancas {
+    color: rgb(255, 255, 255)
+}
+.poppins-bold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.inter {
+
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    top: 300px;
+
+}
+

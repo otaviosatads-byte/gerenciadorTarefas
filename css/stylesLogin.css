@@ -1,0 +1,261 @@
+* {
+    /* marger espaçameot dos itens */
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.imagenNome {
+    position: absolute;
+    top: 10px;
+    left: 85px;
+    background-color: #321880;
+    height: 60px;
+    width: 60px;
+    border-radius: 35%;
+}
+
+.partesRoxas {
+    color: #542BBB;
+}
+
+.partesBrancas {
+    color: rgb(255, 255, 255)
+}
+
+.textoSegundario {
+    color: #A69DCB;
+    position: absolute;
+    top: 230px;
+    font-size: 25px;
+    left: 85px;
+}
+
+.descricao {
+    position: absolute;
+    top: 110px;
+    font-size: 45px;
+    left: 85px;
+    letter-spacing: -3px; /* Quanto menor o número (ex: -2px), mais coladas ficam */
+}
+
+.prancheta {
+    position: absolute;
+    left: 400px;
+    bottom: 0px;
+    width: 280px; /* Define a largura */
+    height: auto; /* Mantém a proporção automática da altura */
+}
+
+.imagen1 {
+    position: absolute;
+    height: 45px;
+    width: 45px;
+    bottom: 250px;
+    size: 90px;
+    left: 85px;
+    background-color: #321880;
+    border-radius: 40%;
+}
+
+.imagen2 {
+    position: absolute;
+    height: 45px;
+    width: 45px;
+    bottom: 200px;
+    size: 90px;
+    left: 85px;
+    background-color: #321880;
+    border-radius: 40%;
+}
+
+.imagen3 {
+    position: absolute;
+    height: 45px;
+    width: 45px;
+    bottom: 150px;
+    size: 90px;
+    left: 85px;
+    background-color: #321880;
+    border-radius: 40%;
+}
+
+.texto1 {
+    position: absolute;
+    bottom: 265px;
+    left: 135px;
+    color: #A69DCB;
+}
+
+.texto2 {
+    position: absolute;
+    bottom: 215px;
+    left: 135px;
+    color: #A69DCB;
+}
+
+.texto3 {
+    position: absolute;
+    bottom: 165px;
+    left: 135px;
+    color: #A69DCB;
+}
+
+.nome {
+    position: absolute;
+    top: 10px;
+    font-size: 50px;
+    left: 150px;
+}
+
+body {
+    background-image:
+        url("../img/fundoLogin.png");
+    background-size: cover;
+    /* centarliza o codigo*/
+    background-position: center;
+    /* impede a repeição da imagem */
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.poppins-bold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.inter {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+.caixaLogin{
+    position: relative;
+    border: 1px, solid #321880;
+    border-radius: 5%;
+    background-color: #110F2D;
+    width: 500px;
+    height: 500px;
+    left: 700px;
+    top: 100px;
+}
+
+.h2Login{
+position: absolute;
+left: 190px;
+top: 60px;
+}
+.imagenLogin{
+    position: absolute;
+    background-color: #321880;
+    border-radius: 35%;
+    left: 225px;
+    top: 15px;
+    width: 40px;
+    height: auto;
+}
+.mensagemLogin{
+position: absolute;
+color: #ffffffff;
+left: 110px;
+top: 120px;
+font-size: 30px;
+}
+.descricaoLogin{
+    position: absolute;
+color: #A69DCB;
+left: 160px;
+top: 150px;
+font-size: 15px;
+}
+
+.campos {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    top: 200px;
+    left: 60px;
+    width: 80%;
+    height: auto;
+}
+
+input{
+    background-color: #110F2D;
+    border-radius: 8px;
+    border: 1px solid #321880;
+    padding: 10px;
+    color: #A69DCB;
+}
+.Lembrar{
+    position: absolute;
+    bottom: 182px;
+    left: 60px;
+    size: 10px;
+}
+.labelLogin{
+    position: absolute;
+    color: #ffffffff;
+    bottom: 180px;
+    left: 80px;
+    font-size: 15px;
+}
+button{
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    width: 80%;
+    gap: 10px;
+    color: #ffffffff;
+    
+}
+.botaoLogin1{
+    padding: 5px;
+    border: 1px solid #6C2BFF;
+    background-color: #6C2BFF;
+}
+.botaoLogin2{
+    background-color: #110F2D ;
+    border: 1px solid #321880 ;
+    padding: 5px;
+}
+
+.iconeGoogle{
+width: 37px;
+height: auto;
+}
+
+.CamposEntrar{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    left:40px; 
+    gap: 10px;
+    bottom: 50px;
+    width: 90%;
+    height: auto;
+}
+.CamposCadastro{
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center; 
+    bottom: 30px;  
+    gap: 80px;
+    left: 85px;
+}
+
+.esqueceuSenha{
+    position: absolute;
+    bottom: 182px;
+    right: 40px;
+    size: 10px;
+
+}

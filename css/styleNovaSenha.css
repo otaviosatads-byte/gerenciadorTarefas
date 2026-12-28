@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("../img/fundoLogin.png");
+    background-size: cover;
+    /* centarliza o codigo*/
+    background-position: center;
+    /* impede a repeição da imagem */
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.caixaNovaSenha{
+    position: relative;
+    width: 400px;
+    height: 410px;
+    background-color: #110F2D;
+    border: 1px solid #321880;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-self: center;
+    top: 100px;
+    gap: 10px;
+}
+
+.corTexto{
+    color: #A69DCB;
+}
+
+.voltarLogin{
+    position: absolute;
+    /* define se a div vai ser flexBox ou grid */
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    left: 20px;
+    top:10px;
+    background-color: transparent;
+    border: 1px solid transparent;
+
+}
+
+.poppins-bold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.inter {
+
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    top: 300px;
+
+}
+
+.nome{
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    top: 50px;
+    font-size: 20px;
+}
+
+.imgCadeado{
+    position: absolute;
+    height: 100px;
+    width: auto;
+    top: 80px;
+}
+
+.partesRoxas {
+    color: #542BBB;
+}
+
+.partesBrancas {
+    color: rgb(255, 255, 255)
+}
+
+.texto1{
+    position: absolute;
+    top: 190px;
+    color: #ffff;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.descricao{
+    position: absolute;
+    top: 220px;
+    color: #A69DCB;
+}
+
+input{
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 80%;
+    height: auto;
+    padding: 10px;
+    border: 1px solid #321880;
+    background-color: #110F2D;
+    border-radius: 8px;
+    top: 260px;
+    color: #A69DCB;
+}
+
+.enviarSenha{
+    position: absolute;
+    padding: 10px;
+    border: 1px solid #6C2BFF;
+    background-color: #6C2BFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    color: #A69DCB;
+    width: 80%;
+    height: auto;
+    top: 360px;
+}
+.alinhar{
+    text-align: center;
+}

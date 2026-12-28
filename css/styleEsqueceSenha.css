@@ -1,0 +1,147 @@
+* {
+    /* marger espaçameot dos itens */
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image:
+        url("img/fundoLogin.png");
+    background-size: cover;
+    /* centarliza o codigo*/
+    background-position: center;
+    /* impede a repeição da imagem */
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.elementosNome{
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    top: 50px;
+    left: 150px;
+    gap: 10px;
+}
+.textoPricipal{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    top: 170px;
+    left: 150px;
+    gap: 5px;
+}
+.nome{
+    font-size: 30px;    
+}
+
+.inter {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+.partesRoxas {
+    color: #542BBB;
+}
+
+.partesBrancas {
+    color: rgb(255, 255, 255)
+}
+
+.icone{
+    width: 40px;
+    height: auto;
+    background-color: #321880;
+    border-radius: 35%;
+}
+
+.poppins-bold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.inter {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+.envelope{
+    position: absolute;
+    left: 190px;
+    bottom: 30px;
+    width: 400px;
+    height: auto;
+}
+.esqueceuSenha{
+    position: absolute;
+    background-color: #110F2D;
+    border:  1px solid #321880;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5% ;
+    width: 500px;
+    height: 470px;
+    right: 150px;
+    top: 100px;
+}
+
+.iconeEsqueceu{
+    position: absolute;
+    width: 40px;
+    height: auto;
+    background-color: #321880;
+    border-radius: 35%;
+    top: 20px;
+}
+
+.texto1{
+    position: absolute;
+    top: 65px;
+    font-size: 25px;
+}
+.texto2{
+    position: absolute;
+    top: 115px;
+    font-size: 25px;
+}
+.descricao{
+    position: absolute;
+    color:#a69dcb;
+    top: 165px;
+}
+input{
+    position: absolute;
+    width: 80%;
+    background-color: #110F2D;
+    border: 1px solid #321880;
+    border-radius: 8px;
+    padding: 10px;
+    height: auto;
+    color:#a69dcb;
+}
+button{
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    width: 80%;
+    height: auto;
+    padding: 10px;
+    gap: 10px;
+    color: #ffff;
+}
+.Paralelismo{
+    position: absolute;
+    bottom: 120px;
+}

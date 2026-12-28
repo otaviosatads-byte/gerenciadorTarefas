@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow</title>
+    <link rel="stylesheet" href="css\styleCadastro.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Libertinus+Serif+Display&family=Nova+Flat&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libertinus+Serif+Display&family=Nova+Flat&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet" />
+
+
+</head>
+
+<body>
+    <div class="caixaCadastro">
+        <img src="img\check_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" class="icone">
+        <h2 class="nome inter"><span class="partesBrancas">Task</span><span class="partesRoxas">Flow</span></h2>
+        <h1 class="inter" style="color: #ffff; position: absolute; top: 70px;">Crie sua Conta</h1>
+        <p class="descicao inter">Começe a organizar suas tarefas hoje!</p>
+        <input id="novoNome" class="inputCadastro inter" type="text" placeholder="Nome completo">
+        <input id="novoEmail" class="inputCadastro inter" type="email" placeholder="Email">
+        <input id="novaSenha" class="inputCadastro inter" type="password" placeholder="Senha">
+        <input id="confimarSenha" class="inputCadastro inter" type="password" placeholder="Confirme senha">
+        <button onclick="fazerCadastro('#E53935')" class="botaoCadastro inter">Criar sua conta</button>
+        <p class="inter recado"></p>
+        <div>
+            <p class="miniTexto inter">Ja têm uma conta?</p>
+            <a class="linkEntrar inter" href="indexLogin.html">Entrar</a>
+        </div>
+
+    </div>
+    <script src="javaScript\cadastro.js"> </script>
+</body>
+
+</html>
