@@ -16,3 +16,18 @@ def inserirUsuario(nome, email, senha):
     
     meubd.commit()
 
+def procurarUsuario(email, senha):
+    comandoProcurar = "select * from usuario where email = %s and senha = %s;" 
+    valores = (email, senha)
+    cursor.execute(comandoProcurar, valores)
+    
+    usuario = cursor.fetchone()
+    
+    if usuario == None:
+        recado = " não foi possivel enctrar usuario";
+        return recado, False
+    
+    else:
+        return usuario, True
+    
+    
